@@ -42,14 +42,14 @@
 
 ### TODO (Further Works)
 
-* Backend
+**Backend**
 
 - [] JWT Based User Authentication
 - [] Performance tuning for Audio transfer
 
-* Frontend
-* Chatbot
+**Frontend**
+**Chatbot**
 
 - [] Fully Deep learning Chatbot System
 
-* Text-to-Speech
+**Text-to-Speech*
