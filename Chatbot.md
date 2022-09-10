@@ -20,14 +20,13 @@ We implemented the rule-based chatbot with Python and MySQL Database.
 
 **Chatbot Rule list**
 
-|Rule|Description|
-|------|------|
-|Schedule| Keyword : "일", "할일", "해야할 일", "일정" <br/> Documentation unfinished. |
-|Current Time| Keyword : "지금 몇시야", "몇시인지 알려줘" <br/> Return current time. |
-|Joke | Keyword : "농담" <br/> Return a funny phrase randomly. |
-|Fortune|Keyword : "운세" <br/> Return a good phrase randomly.|
-|Weather|Keyword : "날씨" + "지역" <br/> Find weather and temperature in the location.|
-
+|Rule|Description|Keyword|Usage|
+|-|-|-|-|
+|Schedule|Return a schedule list of the elderly user. | ```일```, ```할일```, ```해야할 일```, ```일정``` | ```일정 알려줘``` |
+|Current Time|Return current time. | ```지금 몇시야```, ```몇시인지 알려줘``` | ```지금 몇시야?``` |
+|Joke|Return a funny phrase randomly. | ```농담``` | ```농담 해줘``` |
+|Fortune|Return a good phrase randomly.| ```운세``` | ```운세 알려줘``` |
+|Weather|Find weather and temperature in the location.| (```온도``` or ```날씨```) + ```지역``` | ```서울 날씨 알려줘```, ```대전시 온도 알려줘``` |
 ***
 
 ### Deep learning Chatbot
