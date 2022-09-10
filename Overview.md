@@ -36,7 +36,9 @@
 
 ### System Description
 
-* 
+* Elderly Chatbot Service with custom voice TTS
+* The synthesized Audio Streams are transferred through Web socket connection real time.
+* The Caregiver can manage multiple Elderly and communicate with them.
 
 ***
 
@@ -52,4 +54,13 @@
 
 - [ ] Fully Deep learning Chatbot System
 
-**Text-to-Speech*
+**Text-to-Speech**
+
+***
+
+### Other Pages
+
+- Backend
+- Frontend
+- Chatbot
+- TTS
