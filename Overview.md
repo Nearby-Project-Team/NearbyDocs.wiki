@@ -44,12 +44,12 @@
 
 * Backend
 
-    - [] JWT Based User Authentication
-    - [] Performance tuning for Audio transfer
+- [] JWT Based User Authentication
+- [] Performance tuning for Audio transfer
 
 * Frontend
 * Chatbot
 
-    - [] Fully Deep learning Chatbot System
+- [] Fully Deep learning Chatbot System
 
 * Text-to-Speech
