@@ -24,7 +24,7 @@ We implemented the rule-based chatbot with Python and MySQL Database.
 |------|------|
 |Schedule| Keyword : "일", "할일", "해야할 일", "일정" <br/> Documentation unfinished. |
 |Current Time| Keyword : "지금 몇시야", "몇시인지 알려줘" <br/> Documentation unfinished. |
-|Joke||Keyword : "농담" <br/> Return a funny phrase randomly. |
+|Joke | Keyword : "농담" <br/> Return a funny phrase randomly. |
 |Fortune|Keyword : "운세" <br/> Return a good phrase randomly.|
 |Weather|Keyword : "날씨" + "지역" <br/> Find weather and temperature in the location.|
 
