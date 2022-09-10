@@ -1,1 +1,1 @@
-Welcome to the NearbyDocs wiki!
+Document for Nearby Project
