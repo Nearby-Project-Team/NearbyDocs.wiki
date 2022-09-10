@@ -2,6 +2,9 @@
 
 ***
 
+### [Rule-Based Repository](https://github.com/Nearby-Project-Team/RuleBasedChatbot)
+### [Deep learning Repository](https://github.com/Nearby-Project-Team/NearbyProject-Chatbot)
+
 ### Chatbot Overview
 
 In Nearby Project, we made both the rule-based and deep learning chatbot.   
