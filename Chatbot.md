@@ -1,0 +1,29 @@
+## Chatbot Document Page
+
+***
+
+### Chatbot Overview
+
+In Nearby Project, we made both the rule-based and deep learning chatbot.   
+Because of the lack of Dataset and computing resource, the performance of our Chatbot is not good.  
+So, we decided to use both of the rule-based and deep learning manner.
+In the further work, we are going to fine-tune the deep learning model so that we can use only deep learning chatbot.  
+
+***
+
+### Rule-based Chatbot
+
+We implemented the rule-based chatbot with Python and MySQL Database.
+
+**Chatbot Rule list**
+
+|Rule|Description|
+|------|------|
+|Rule 1|Description|
+
+***
+
+### Deep learning Chatbot
+
+We used pre-trained koGPT2 model and this [opensource](https://github.com/haven-jeon/KoGPT2-chatbot). 
+And we fine-tuned our model with our custom dataset. 
