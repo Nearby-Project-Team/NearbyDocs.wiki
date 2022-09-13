@@ -6,7 +6,7 @@
 
 ***
 
-![](https://github.com/Nearby-Project-Team/NearbyDocs/blob/main/img/SWArchitecture.png)
+![](https://github.com/Nearby-Project-Team/NearbyDocs/blob/main/img/SWArchitecture.jpg)
 
 ***
 
