@@ -42,19 +42,8 @@ We implemented the rule-based chatbot with Python and MySQL Database.
 |지금 몇시야||
 ||지금은 9월 15일 0시 41분 입니다.|
 |할 일 알려줘||
+||원하시던 요청은 ('2023년 9월 17일 9시 30분', '프로젝트 A 정기 회의', 'ONCE'), ('2023년 9월 17일 12시 정각', '홍길동과 점심 식사', 'ONCE') 입니다.|
 
-<table>
-<thead>
-<tr>
-<th>Elderly</th><th>Chatbot</th>
-</tr>
-</thead>
-<tbody>
-<tr><td colspan=2></td></tr>
-<tr><td colspan=2></td></tr>
-<tr><td colspan=2></td></tr>
-</tbody>
-</table>
 ***
 
 
