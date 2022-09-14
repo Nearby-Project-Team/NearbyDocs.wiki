@@ -27,7 +27,37 @@ We implemented the rule-based chatbot with Python and MySQL Database.
 |Joke|Return a funny phrase randomly. | ```농담``` | ```농담 해줘``` |
 |Fortune|Return a good phrase randomly.| ```운세``` | ```운세 알려줘``` |
 |Weather|Find weather and temperature in the location.| (```온도``` or ```날씨```) + ```지역``` | ```서울 날씨 알려줘```, ```대전시 온도 알려줘``` |
+
+**Rule Based Chatbot Scenario**
+|Elderly|Chatbot|
+|:-|-:|
+|안녕||
+||반가워요|
+|서울 날씨 알려줘||
+||서울특별시의 온도는 이십일쩜오도이고, 비가 오지 않습니다.|
+|농담 해줘||
+||침대를 밀고 돌리면? 배드민턴.|
+|운세 어때||
+||좋은 만남이 있을지도 모릅니다.|
+|지금 몇시야||
+||지금은 9월 15일 0시 41분 입니다.|
+|할 일 알려줘||
+
+<table>
+<thead>
+<tr>
+<th>Elderly</th><th>Chatbot</th>
+</tr>
+</thead>
+<tbody>
+<tr><td colspan=2></td></tr>
+<tr><td colspan=2></td></tr>
+<tr><td colspan=2></td></tr>
+</tbody>
+</table>
 ***
+
+
 
 ### Deep learning Chatbot
 
