@@ -18,6 +18,13 @@ The diagram above explains our project's architecture. The Chatbot Server/TTS Se
 * Relational Database Server: RDB for saving user data
 * Redis: PubSub Messaging System for chatting between Caregiver, Elderly and Chatbot.
 
+Basically, All the component communicate each other in the RESTful manner. But for Chatting, User Applications and Server will linked through the Socket.IO. The diagram below will explain the communication architecture of chatting situations.
+
+![Communication.jpg](https://github.com/Nearby-Project-Team/NearbyDocs/blob/main/img/Communication.jpg)
+
+As you can see, Applications and Backend server communicate each other by Socket.IO. But, the Chatbot Server and TTS server use the HTTP.  
+And except for this, all of other components uses the HTTP(S). 
+
 ***
 
 ### Development and deployment environment
