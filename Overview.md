@@ -6,7 +6,7 @@
 
 ***
 
-![AIAudioSyncBackend-Contest Architectur.jpg](https://github.com/Nearby-Project-Team/NearbyDocs/blob/main/img/AIAudioSyncBackend-Contest%20Architectur.jpg)
+![AIAudioSyncBackend-Contest Architectur.jpg](https://github.com/Nearby-Project-Team/NearbyDocs/blob/main/img/Architecture.jpg)
 ***
 
 ### Development and deployment environment
