@@ -52,3 +52,4 @@ We implemented the rule-based chatbot with Python and MySQL Database.
 
 We used pre-trained koGPT2 model and this [opensource](https://github.com/haven-jeon/KoGPT2-chatbot). 
 And we fine-tuned our model with our custom dataset. 
+We deployed our model by torchserving in the on premise GPU server. 
