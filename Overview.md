@@ -7,6 +7,17 @@
 ***
 
 ![AIAudioSyncBackend-Contest Architectur.jpg](https://github.com/Nearby-Project-Team/NearbyDocs/blob/main/img/Architecture.jpg)
+
+The diagram above explains our project's architecture. The Chatbot Server/TTS Server/Central Backend Server/DB Server are deployed in the On-premise Server and communicate with the flutter user application. The role of the each component is below:
+
+* Central Backend Server: This backend server is for User Authentication/Authorization/Data processing. The central processing unit for our whole SW.
+* Deep learning TTS Server: Train and Synthesize user's custom voice. 
+* Chatbot Server: Chatbot server that generate dialogue for the elderly user.
+* AWS S3: Storage for saving the User's voice and trained model files.
+* Caregiver/Elderly Application: User Application for Caregiver and Elderly
+* Relational Database Server: RDB for saving user data
+* Redis: PubSub Messaging System for chatting between Caregiver, Elderly and Chatbot.
+
 ***
 
 ### Development and deployment environment
