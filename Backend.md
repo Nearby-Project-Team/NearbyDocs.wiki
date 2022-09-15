@@ -53,7 +53,12 @@ Backend Document is written by Postman. This link is published in the link [here
 
 ***
 
-### TODO
+### TODO (Further Works)
 
 - [ ] JWT based User Authentication
 - [ ] Performance tuning for audio stream transfer
+- [ ] Additional User(Elderly/Caregiver) Verification Process (e.g. Email Verification)
+
+### More information
+
+For more information, check out the README page in the Nest Backend Repository
