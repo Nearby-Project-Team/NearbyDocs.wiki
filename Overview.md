@@ -59,7 +59,7 @@
 
 ### Other Pages
 
-- Backend
+- [Backend](https://github.com/Nearby-Project-Team/NearbyDocs/wiki/Backend)
 - Frontend
-- Chatbot
+- [Chatbot](https://github.com/Nearby-Project-Team/NearbyDocs/wiki/Chatbot)
 - TTS
